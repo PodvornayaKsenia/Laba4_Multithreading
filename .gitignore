@@ -1,0 +1,17 @@
+1
+2
+3
+
+*.o
+*.out
+*.exe
+*.zip
+
+target/
+build/
+.vscode/
+.idea/
+
+core
+core.*
+.env
